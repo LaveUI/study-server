@@ -20,4 +20,3 @@ study-server/
 │   └── assets/
 └── README.md
 
-This repository is a minimal scaffold for the study-server frontend. Replace placeholders with real assets and logic.
